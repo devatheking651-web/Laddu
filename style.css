@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  overflow: hidden; color: #fff7fb;
+  background:
+    radial-gradient(circle at 20% 20%, #71345f88, transparent 34%),
+    radial-gradient(circle at 80% 75%, #432c7a88, transparent 38%),
+    linear-gradient(135deg, #140d24, #28152f 55%, #10182c);
+  font-family: Georgia, "Times New Roman", serif;
+}
+.glow {
+  position: fixed; width: min(75vw, 560px); aspect-ratio: 1;
+  border-radius: 50%; background: #ff7bb522; filter: blur(65px);
+  animation: breathe 5s ease-in-out infinite alternate;
+}
+main {
+  position: relative; width: min(90vw, 850px); padding: 4rem 2rem;
+  text-align: center; border: 1px solid #ffffff30; border-radius: 28px;
+  background: #ffffff0b; box-shadow: 0 25px 90px #0006;
+  backdrop-filter: blur(10px); animation: rise 1.2s ease both;
+}
+.eyebrow {
+  color: #ffc5df; font: 600 .72rem/1.4 Arial, sans-serif;
+  letter-spacing: .42em; text-transform: uppercase; margin-bottom: 2rem;
+}
+h1 {
+  margin: 0 auto; max-width: 760px; font-size: clamp(2.1rem, 7vw, 5.2rem);
+  line-height: 1.22; font-weight: 500; letter-spacing: .025em;
+  white-space: pre-line;
+  background: linear-gradient(110deg, #fff 10%, #ffc0dc 48%, #ffe8b8 85%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-shadow: 0 0 34px #ff8ec333;
+  animation: shimmer 5s ease-in-out infinite;
+}
+.line {
+  width: 76px; height: 1px; margin: 2.4rem auto 1.3rem;
+  background: linear-gradient(90deg, transparent, #ffc5df, transparent);
+}
+.sub { color: #e8cbdc; font: italic 1rem Arial, sans-serif; letter-spacing: .12em; }
+.sparkle { position: fixed; color: #ffd6e8; opacity: .65; animation: float 7s ease-in-out infinite; }
+.s1 { top: 15%; left: 13%; font-size: 1.4rem; }
+.s2 { right: 15%; top: 24%; animation-delay: -2s; }
+.s3 { bottom: 17%; left: 20%; animation-delay: -4s; }
+.s4 { bottom: 13%; right: 14%; font-size: 1.3rem; animation-delay: -1s; }
+@keyframes breathe { to { transform: scale(1.18); opacity: .65; } }
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes shimmer { 50% { filter: brightness(1.18); } }
+@keyframes float { 50% { transform: translateY(-15px) rotate(12deg); opacity: 1; } }
+@media (max-width: 480px) {
+  main { padding: 3.2rem 1.2rem; }
+  .eyebrow { letter-spacing: .25em; }
+}

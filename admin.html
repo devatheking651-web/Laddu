@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un Azhagai - Admin</title>
+<link rel="stylesheet" href="/admin.css">
+<script src="/admin.js" defer></script>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>UN AZHAGAI ✨</h1>
+    <p>Admin Control Dashboard</p>
+  </header>
+
+  <section class="panel" id="loginSection">
+    <h2>Admin Login</h2>
+    <form id="loginForm">
+      <label for="username">Username</label>
+      <input id="username" type="text" autocomplete="username" required maxlength="100">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" required maxlength="200">
+      <button type="submit">LOGIN</button>
+    </form>
+    <p id="loginStatus" role="status"></p>
+  </section>
+
+  <section class="panel" id="dashboardSection" hidden>
+    <h2>Message Management</h2>
+    <p>Edit the message shown on your website.</p>
+    <form id="messageForm">
+      <label for="title">Main Title</label>
+      <input id="title" maxlength="100" required>
+      <label for="line1">First Line</label>
+      <input id="line1" maxlength="150" required>
+      <label for="line2">Second Line</label>
+      <input id="line2" maxlength="150" required>
+      <label for="subtitle">Subtitle</label>
+      <input id="subtitle" maxlength="200" required>
+      <button type="submit">SAVE CHANGES</button>
+    </form>
+    <p id="updateStatus" role="status"></p>
+    <button type="button" class="secondary" id="previewButton">VIEW WEBSITE</button>
+    <button type="button" class="logout" id="logoutButton">LOGOUT</button>
+  </section>
+</div>
+</body>
+</html>
